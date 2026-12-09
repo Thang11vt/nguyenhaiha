@@ -1,0 +1,797 @@
+
+
+<!DOCTYPE html>
+
+<html lang="vi">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nguyễn Hải Hà | Trang cá nhân</title>
+
+<style>
+
+:root {
+
+  --pink: #d982a5;
+
+  --deep: #75445d;
+
+  --soft: #fff7fa;
+
+  --text: #493944;
+
+  --muted: #876f7c;
+
+  --line: #f0dce5;
+
+}
+
+* {
+
+  box-sizing: border-box;
+
+}
+
+html {
+
+  scroll-behavior: smooth;
+
+}
+
+body {
+
+  margin: 0;
+
+  color: var(--text);
+
+  font-family: "Segoe UI", Arial, sans-serif;
+
+  background: linear-gradient(135deg, #fff8fb, #f8edf4, #f2effb);
+
+  line-height: 1.65;
+
+}
+
+a {
+
+  color: inherit;
+
+}
+
+.hero {
+
+  min-height: 390px;
+
+  padding: 28px 20px 64px;
+
+  text-align: center;
+
+  color: white;
+
+  background:
+
+    linear-gradient(120deg, rgba(94,54,78,.78), rgba(202,119,153,.66)),
+
+    url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1800&q=85") center/cover;
+
+  position: relative;
+
+  overflow: hidden;
+
+}
+
+.topline {
+
+  max-width: 1050px;
+
+  margin: auto;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  font-size: 13px;
+
+  letter-spacing: 1.5px;
+
+  text-transform: uppercase;
+
+}
+
+.hero-content {
+
+  padding-top: 55px;
+
+}
+
+.tag {
+
+  display: inline-block;
+
+  padding: 6px 16px;
+
+  border: 1px solid white;
+
+  border-radius: 30px;
+
+  font-size: 13px;
+
+}
+
+h1 {
+
+  font-family: Georgia, serif;
+
+  font-weight: 500;
+
+  font-size: clamp(38px, 7vw, 65px);
+
+  margin: 14px 0 5px;
+
+}
+
+.hero p {
+
+  margin: 0;
+
+  font-size: 17px;
+
+}
+
+nav {
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 10;
+
+  background: rgba(255,250,252,.93);
+
+  border-bottom: 1px solid var(--line);
+
+}
+
+nav .nav-inner {
+
+  max-width: 1050px;
+
+  margin: auto;
+
+  padding: 12px 18px;
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 30px;
+
+  flex-wrap: wrap;
+
+}
+
+nav a {
+
+  text-decoration: none;
+
+  color: var(--deep);
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+}
+
+nav a:hover {
+
+  color: var(--pink);
+
+}
+
+main {
+
+  width: min(1000px, calc(100% - 32px));
+
+  margin: -32px auto 55px;
+
+  position: relative;
+
+  z-index: 2;
+
+}
+
+section {
+
+  background: rgba(255,255,255,.94);
+
+  border: 1px solid var(--line);
+
+  border-radius: 22px;
+
+  padding: clamp(22px, 4vw, 38px);
+
+  margin-bottom: 22px;
+
+  box-shadow: 0 12px 35px rgba(110,69,91,.07);
+
+}
+
+.section-title {
+
+  text-align: center;
+
+  margin: 0 0 23px;
+
+  color: var(--deep);
+
+  font-family: Georgia, serif;
+
+  font-size: 29px;
+
+  font-weight: 500;
+
+}
+
+.section-title::after {
+
+  content: "";
+
+  display: block;
+
+  width: 48px;
+
+  height: 2px;
+
+  background: #d994b0;
+
+  margin: 11px auto 0;
+
+}
+
+.intro {
+
+  display: grid;
+
+  grid-template-columns: 190px 1fr;
+
+  gap: 28px;
+
+  align-items: center;
+
+}
+
+.portrait {
+
+  width: 180px;
+
+  height: 210px;
+
+  object-fit: cover;
+
+  border-radius: 90px 90px 24px 24px;
+
+  border: 7px solid #fff0f5;
+
+  box-shadow: 0 8px 22px rgba(117,68,93,.13);
+
+}
+
+.intro p {
+
+  margin: 8px 0;
+
+}
+
+.info-line {
+
+  padding: 8px 0;
+
+  border-bottom: 1px dashed var(--line);
+
+}
+
+.info-line strong {
+
+  color: var(--deep);
+
+  display: inline-block;
+
+  min-width: 105px;
+
+}
+
+.cards {
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 17px;
+
+}
+
+.interest {
+
+  overflow: hidden;
+
+  border-radius: 17px;
+
+  background: #fff8fb;
+
+  border: 1px solid var(--line);
+
+  transition: transform .2s, box-shadow .2s;
+
+}
+
+.interest:hover {
+
+  transform: translateY(-5px);
+
+  box-shadow: 0 10px 22px rgba(117,68,93,.11);
+
+}
+
+.interest img {
+
+  width: 100%;
+
+  height: 155px;
+
+  display: block;
+
+  object-fit: cover;
+
+}
+
+.interest div {
+
+  padding: 14px 15px 17px;
+
+}
+
+.interest h3 {
+
+  color: var(--deep);
+
+  margin: 0 0 5px;
+
+  font-size: 17px;
+
+}
+
+.interest p {
+
+  color: var(--muted);
+
+  margin: 0;
+
+  font-size: 14px;
+
+}
+
+.quote {
+
+  text-align: center;
+
+  padding: 24px;
+
+  border-radius: 17px;
+
+  background: linear-gradient(120deg, #fff1f6, #f7f0fb);
+
+  color: var(--deep);
+
+  font-family: Georgia, serif;
+
+  font-size: 20px;
+
+}
+
+.socials {
+
+  display: flex;
+
+  justify-content: center;
+
+  flex-wrap: wrap;
+
+  gap: 13px;
+
+}
+
+.social {
+
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  padding: 11px 20px;
+
+  border-radius: 30px;
+
+  text-decoration: none;
+
+  background: #fff2f7;
+
+  border: 1px solid #efd5e1;
+
+  color: var(--deep);
+
+  font-weight: 650;
+
+  transition: .2s;
+
+}
+
+.social:hover {
+
+  background: var(--pink);
+
+  color: white;
+
+  transform: translateY(-2px);
+
+}
+
+footer {
+
+  text-align: center;
+
+  padding: 27px 15px;
+
+  background: #69465a;
+
+  color: #fff2f7;
+
+  font-size: 13px;
+
+}
+
+footer strong {
+
+  font-family: Georgia, serif;
+
+  font-size: 18px;
+
+  font-weight: 500;
+
+}
+
+@media (max-width: 650px) {
+
+  .hero {
+
+    min-height: 350px;
+
+  }
+
+  .hero-content {
+
+    padding-top: 62px;
+
+  }
+
+  .intro {
+
+    grid-template-columns: 1fr;
+
+    text-align: center;
+
+  }
+
+  .portrait {
+
+    margin: auto;
+
+  }
+
+  .info-line strong {
+
+    min-width: 0;
+
+  }
+
+  .cards {
+
+    grid-template-columns: 1fr;
+
+  }
+
+  .interest {
+
+    display: grid;
+
+    grid-template-columns: 120px 1fr;
+
+    align-items: center;
+
+  }
+
+  .interest img {
+
+    height: 125px;
+
+  }
+
+  nav .nav-inner {
+
+    gap: 10px 20px;
+
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header class="hero" id="home">
+
+  <div class="topline">
+
+    <span>✿ My little space</span>
+
+    <span>Personal website · 2026</span>
+
+  </div>
+
+  <div class="hero-content">
+
+    <span class="tag">WELCOME TO MY WORLD</span>
+
+    <h1>Nguyễn Hải Hà</h1>
+
+    <p>Học sinh lớp 12A7 · Dịu dàng, tự tin và luôn là chính mình</p>
+
+  </div>
+
+</header>
+
+<nav>
+
+  <div class="nav-inner">
+
+    <a href="#about">Giới thiệu</a>
+
+    <a href="#hobbies">Sở thích</a>
+
+    <a href="#dream">Ước mơ</a>
+
+    <a href="#gallery">Khoảnh khắc</a>
+
+    <a href="#connect">Kết nối</a>
+
+  </div>
+
+</nav>
+
+<main>
+
+<section id="about">
+
+  <h2 class="section-title">Một chút về mình</h2>
+
+  <div class="intro">
+
+    <img class="portrait"
+
+    src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=600&q=85"
+
+    alt="Ảnh chân dung minh họa">
+
+    <div>
+
+      <p>Xin chào! Mình là <strong>Nguyễn Hải Hà</strong>,
+
+      hiện đang là học sinh lớp <strong>12A7</strong>.
+
+      Mình yêu thích những điều nhỏ bé, xinh xắn và
+
+      luôn muốn lưu giữ những khoảnh khắc đáng nhớ
+
+      trong cuộc sống.</p>
+
+      <div class="info-line"><strong>Họ và tên:</strong> Nguyễn Hải Hà</div>
+
+      <div class="info-line"><strong>Lớp:</strong> 12A7</div>
+
+      <div class="info-line"><strong>Giới tính:</strong> Nữ</div>
+
+      <div class="info-line"><strong>Tính cách:</strong> Thân thiện, vui vẻ, hòa đồng</div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="hobbies">
+
+  <h2 class="section-title">Những điều mình yêu thích</h2>
+
+  <div class="cards">
+
+    <article class="interest">
+
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=85" alt="Thời trang">
+
+      <div>
+
+        <h3>Thời trang & làm đẹp</h3>
+
+        <p>Yêu thích phối đồ, chăm sóc bản thân và khám phá phong cách riêng.</p>
+
+      </div>
+
+    </article>
+
+    <article class="interest">
+
+      <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=85" alt="Chụp ảnh">
+
+      <div>
+
+        <h3>Chụp ảnh & lưu giữ kỷ niệm</h3>
+
+        <p>Thích chụp những bức hình đẹp và lưu lại khoảnh khắc bên bạn bè.</p>
+
+      </div>
+
+    </article>
+
+    <article class="interest">
+
+      <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=700&q=85" alt="Nghe nhạc">
+
+      <div>
+
+        <h3>Nghe nhạc & xem phim</h3>
+
+        <p>Tận hưởng những giai điệu yêu thích và những bộ phim thú vị.</p>
+
+      </div>
+
+    </article>
+
+  </div>
+
+</section>
+
+<section id="dream">
+
+  <h2 class="section-title">Điều mình hướng tới</h2>
+
+  <div class="quote">
+
+    “Mỗi ngày cố gắng một chút, để phiên bản ngày mai luôn tốt hơn hôm qua.”
+
+  </div>
+
+  <p style="text-align:center; max-width:720px; margin:20px auto 0;">
+
+    Mình mong muốn có thật nhiều trải nghiệm đẹp,
+
+    học hỏi thêm những điều mới và từng bước thực hiện
+
+    ước mơ của bản thân. Dù chặng đường phía trước có
+
+    thử thách, mình vẫn sẽ luôn cố gắng và tin vào chính mình.
+
+  </p>
+
+</section>
+
+<section id="gallery">
+
+  <h2 class="section-title">Góc nhỏ dễ thương</h2>
+
+  <div class="cards">
+
+    <article class="interest">
+
+      <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=85" alt="Hoa tươi">
+
+      <div>
+
+        <h3>Flowers</h3>
+
+        <p>Một chút sắc hoa cho ngày thêm dịu dàng.</p>
+
+      </div>
+
+    </article>
+
+    <article class="interest">
+
+      <img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=700&q=85" alt="Bạn bè">
+
+      <div>
+
+        <h3>Good moments</h3>
+
+        <p>Trân trọng những phút giây vui vẻ bên mọi người.</p>
+
+      </div>
+
+    </article>
+
+    <article class="interest">
+
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=85" alt="Bầu trời đêm">
+
+      <div>
+
+        <h3>Little dreams</h3>
+
+        <p>Luôn giữ trong tim những ước mơ thật đẹp.</p>
+
+      </div>
+
+    </article>
+
+  </div>
+
+</section>
+
+<section id="connect">
+
+  <h2 class="section-title">Kết nối với mình</h2>
+
+  <p style="text-align:center; color:var(--muted);">
+
+    Ghé thăm những trang cá nhân của mình nhé!
+
+  </p>
+
+  <div class="socials">
+
+    <a class="social"
+
+    href="https://locket.cam/ng.h.ha"
+
+    target="_blank" rel="noopener noreferrer">
+
+    ♡ Locket</a>
+
+    <a class="social"
+
+    href="https://www.facebook.com/hai.ha.419801?mibextid=wwXIfr&rdid=A7vuOPzNYgqrI9Hd&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1A3cr875SN%2F%3Fmibextid%3DwwXIfr"
+
+    target="_blank" rel="noopener noreferrer">
+
+    f Facebook</a>
+
+    <a class="social"
+
+    href="https://www.tiktok.com/@_ngha_08?_r=1&_d=secCgYIASAHKAESPgo8s%2FzTMdTAF9rxVDZmgndyY0QtcKQSTZ8Iv38lNSKJ7XDTv8LV9pwinNABIZ9dXWf7EwLCI95bBDIAQRWMGgA%3D&_svg=1&checksum=34b5267fc34ee18dcd7b0b5dc8884537c26144ba272c6458e78e4b34af244d70&item_author_type=1&reflow_sign_scene=7&rgssign=8.1.Uq6_htCXmA_BbHM-KnnjGg&sec_uid=MS4wLjABAAAAe8qgn9RLCBcpH8k0Gs7F4hEJscwSKAMy5mcXg7S_Teh3vJygkc_aI2-eXb0Gnj3J&sec_user_id=MS4wLjABAAAAe8qgn9RLCBcpH8k0Gs7F4hEJscwSKAMy5mcXg7S_Teh3vJygkc_aI2-eXb0Gnj3J&share_app_id=1180&share_author_id=7506834291595412488&share_link_id=85BCCD16-6DEA-4948-9EB8-A700BFE2D25D&share_region=VN&share_scene=1&sharer_language=vi&social_share_type=4&source=h5_t&timestamp=1796817066&tt_from=copy&u_code=ekcead56h4gcif&ug_btm=b0%2Cb0&user_id=7506834291595412488&utm_campaign=client_share&utm_medium=ios&utm_source=copy"
+
+    target="_blank" rel="noopener noreferrer">
+
+    ♪ TikTok</a>
+
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+
+  <strong>Nguyễn Hải Hà · 12A7</strong>
+
+  <div>Thank you for visiting my little world ♡</div>
+
+</footer>
+
+</body>
+
+</html>
